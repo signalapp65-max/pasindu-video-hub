@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASINDU VIDEO HUB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071322;color:white;font-family:Arial;text-align:center}
+header{padding:30px 12px;background:linear-gradient(120deg,#073b2b,#14213d,#641c2b);border-bottom:2px solid #eac65c}
+.logo{font-size:27px;font-weight:bold;color:#ffdb78}
+header p{letter-spacing:2px;color:#eee;font-size:11px}
+main{max-width:850px;margin:auto;padding:20px}
+h1{color:#ffdc86}
+.subtitle{color:#c5d0df}
+.videos{display:grid;grid-template-columns:1fr;gap:16px;margin-top:25px}
+.video{background:#17263b;border:1px solid #c8a84d;border-radius:15px;padding:25px}
+.video .play{font-size:40px}
+.video h3{color:#ffdc86}
+.video p{color:#b8c6d8}
+.buttons{display:grid;gap:12px;margin:25px auto;max-width:400px}
+.btn{display:block;padding:16px;border-radius:12px;text-decoration:none;color:white;font-weight:bold}
+.wa{background:#16a34a}
+.yt{background:#dc2626}
+.tg{background:#1689d5}
+.group{background:#087c50}
+.admin{display:inline-block;margin:20px;color:#f5d477;text-decoration:none;border:1px solid #f5d477;padding:12px 22px;border-radius:10px}
+footer{padding:25px;color:#9caec3;font-size:12px}
+.snow{position:fixed;top:-20px;z-index:9;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.2}}
+@media(min-width:600px){.videos{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">💎 PASINDU VIDEO HUB</div>
+<p>🎄 CHRISTMAS SPECIAL EDITION 🎄</p>
+<div style="font-size:40px">🎅 🎄 ❄️ 🎁</div>
+</header>
+<main>
+<h1>❄️ Welcome ❄️</h1>
+<p class="subtitle">Enjoy our latest videos and special content.</p>
+<h2>🎬 OUR VIDEOS</h2>
+<div class="videos">
+<div class="video"><div class="play">▶️</div><h3>VIDEO 01</h3><p>Video coming soon</p></div>
+<div class="video"><div class="play">▶️</div><h3>VIDEO 02</h3><p>Video coming soon</p></div>
+<div class="video"><div class="play">▶️</div><h3>VIDEO 03</h3><p>Video coming soon</p></div>
+</div>
+<div class="buttons">
+<a class="btn wa" href="#">💚 CONTACT WHATSAPP</a>
+<a class="btn yt" href="#">▶ GO TO YOUTUBE</a>
+<a class="btn tg" href="#">✈ GO TO TELEGRAM</a>
+<a class="btn group" href="#">👥 GO TO WHATSAPP GROUP</a>
+</div>
+<a class="admin" href="admin.html">🔐 ADMIN PANEL</a>
+</main>
+<footer>© 2026 PASINDU VIDEO HUB 💎</footer>
+<script>
+setInterval(()=>{
+let s=document.createElement("span");
+s.className="snow";
+s.textContent=["❄","❅","✦"][Math.floor(Math.random()*3)];
+s.style.left=Math.random()*100+"vw";
+s.style.fontSize=(12+Math.random()*18)+"px";
+s.style.animationDuration=(5+Math.random()*7)+"s";
+document.body.appendChild(s);
+setTimeout(()=>s.remove(),13000);
+},250);
+</script>
+</body>
+</html>
