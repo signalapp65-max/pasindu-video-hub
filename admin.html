@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PASINDU VIDEO HUB - Admin</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090d18;color:white;font-family:Arial,sans-serif;padding:20px}
+.container{max-width:600px;margin:auto}
+h1{text-align:center;color:#f5c542}
+.card{background:#151d30;padding:18px;border-radius:14px;margin:18px 0;border:1px solid #34415c}
+h2{color:#f5c542;font-size:19px}
+label{display:block;margin:14px 0 7px}
+input{width:100%;padding:12px;border-radius:8px;border:1px solid #53617c;background:#080e1b;color:white}
+button{width:100%;padding:14px;background:#e9b832;color:#111;border:0;border-radius:9px;font-weight:bold;margin-top:18px}
+.note{color:#b8c4d9;font-size:13px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>💎 PASINDU VIDEO HUB</h1>
+<p style="text-align:center">🎄 Admin Control Panel 🎄</p>
+
+<div class="card">
+<h2>🎬 First Video</h2>
+<label>Video Title</label>
+<input id="title1" placeholder="Enter first video title">
+<label>Select Video File</label>
+<input id="video1" type="file" accept="video/*">
+</div>
+
+<div class="card">
+<h2>🎬 Second Video</h2>
+<label>Video Title</label>
+<input id="title2" placeholder="Enter second video title">
+<label>Select Video File</label>
+<input id="video2" type="file" accept="video/*">
+</div>
+
+<div class="card">
+<h2>🔗 Contact Buttons</h2>
+<label>WhatsApp Contact Link</label>
+<input id="whatsapp" placeholder="Enter WhatsApp link">
+<label>YouTube Link</label>
+<input id="youtube" placeholder="Enter YouTube link">
+<label>Telegram Link</label>
+<input id="telegram" placeholder="Enter Telegram link">
+<label>WhatsApp Group Link</label>
+<input id="group" placeholder="Enter WhatsApp Group link">
+</div>
+
+<button onclick="saveSettings()">💾 Save Settings</button>
+<p class="note" id="message"></p>
+<p class="note">⚠️ This is the initial admin interface. Permanent video uploads, secure login and website updates will work after connecting online storage and a backend.</p>
+</div>
+
+<script>
+function saveSettings(){
+const data={
+title1:document.getElementById("title1").value,
+title2:document.getElementById("title2").value,
+whatsapp:document.getElementById("whatsapp").value,
+youtube:document.getElementById("youtube").value,
+telegram:document.getElementById("telegram").value,
+group:document.getElementById("group").value
+};
+localStorage.setItem("pasinduVideoHubSettings",JSON.stringify(data));
+document.getElementById("message").textContent=
+"Settings saved on this device. Online publishing will be enabled after backend setup.";
+}
+</script>
+</body>
+</html>
