@@ -3,70 +3,190 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PASINDU VIDEO HUB</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PASINDU VIDEO HUB 💎</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#071322;color:white;font-family:Arial;text-align:center}
-header{padding:30px 12px;background:linear-gradient(120deg,#073b2b,#14213d,#641c2b);border-bottom:2px solid #eac65c}
-.logo{font-size:27px;font-weight:bold;color:#ffdb78}
-header p{letter-spacing:2px;color:#eee;font-size:11px}
-main{max-width:850px;margin:auto;padding:20px}
-h1{color:#ffdc86}
-.subtitle{color:#c5d0df}
-.videos{display:grid;grid-template-columns:1fr;gap:16px;margin-top:25px}
-.video{background:#17263b;border:1px solid #c8a84d;border-radius:15px;padding:25px}
-.video .play{font-size:40px}
-.video h3{color:#ffdc86}
-.video p{color:#b8c6d8}
-.buttons{display:grid;gap:12px;margin:25px auto;max-width:400px}
-.btn{display:block;padding:16px;border-radius:12px;text-decoration:none;color:white;font-weight:bold}
-.wa{background:#16a34a}
-.yt{background:#dc2626}
-.tg{background:#1689d5}
-.group{background:#087c50}
-.admin{display:inline-block;margin:20px;color:#f5d477;text-decoration:none;border:1px solid #f5d477;padding:12px 22px;border-radius:10px}
-footer{padding:25px;color:#9caec3;font-size:12px}
-.snow{position:fixed;top:-20px;z-index:9;pointer-events:none;animation:fall linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.2}}
-@media(min-width:600px){.videos{grid-template-columns:repeat(3,1fr)}}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:linear-gradient(135deg,#080018,#18052d,#310b27);
+ min-height:100vh;
+}
+header{
+ text-align:center;
+ padding:32px 12px 20px;
+ background:linear-gradient(120deg,#230047,#610044,#18245d);
+ border-bottom:2px solid #e7b8ff;
+}
+header h1{
+ margin:0;
+ font-size:27px;
+ color:#ffe28a;
+ text-shadow:0 0 14px #ffb000;
+}
+header p{color:#eee;margin:10px 0 0}
+.container{max-width:850px;margin:25px auto;padding:15px}
+.video-card{
+ background:#ffffff12;
+ border:1px solid #bd8bff;
+ border-radius:17px;
+ padding:15px;
+ margin:18px 0;
+ box-shadow:0 5px 22px #0008;
+}
+.video-card h2{font-size:18px;color:#ffe28a}
+.thumb{
+ width:100%;
+ aspect-ratio:16/9;
+ border-radius:12px;
+ object-fit:cover;
+ background:linear-gradient(135deg,#28104a,#8b176c);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ cursor:pointer;
+ overflow:hidden;
+ position:relative;
+}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.play{
+ position:absolute;
+ font-size:55px;
+ text-shadow:0 2px 12px #000;
+}
+.watch{color:#ffe28a;text-align:center;font-size:13px}
+#player{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#000e;
+ z-index:10;
+ align-items:center;
+ justify-content:center;
+ padding:12px;
+}
+.playerbox{width:100%;max-width:850px}
+.playerbox iframe{width:100%;aspect-ratio:16/9;border:0}
+.close{
+ display:block;
+ margin:0 0 10px auto;
+ background:#e43d69;color:white;
+ border:0;border-radius:8px;padding:10px 18px;
+ font-size:16px;
+}
+.contacts{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:30px;
+}
+.contacts a{
+ text-align:center;
+ text-decoration:none;
+ padding:15px 5px;
+ border-radius:12px;
+ color:white;
+ font-weight:bold;
+ background:linear-gradient(120deg,#7426ad,#d12c78);
+}
+footer{text-align:center;color:#cbbbdc;padding:25px;font-size:13px}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">💎 PASINDU VIDEO HUB</div>
-<p>🎄 CHRISTMAS SPECIAL EDITION 🎄</p>
-<div style="font-size:40px">🎅 🎄 ❄️ 🎁</div>
+<h1>💎 PASINDU VIDEO HUB 💎</h1>
+<p>Welcome to our Premium Video Hub</p>
 </header>
-<main>
-<h1>❄️ Welcome ❄️</h1>
-<p class="subtitle">Enjoy our latest videos and special content.</p>
-<h2>🎬 OUR VIDEOS</h2>
-<div class="videos">
-<div class="video"><div class="play">▶️</div><h3>VIDEO 01</h3><p>Video coming soon</p></div>
-<div class="video"><div class="play">▶️</div><h3>VIDEO 02</h3><p>Video coming soon</p></div>
-<div class="video"><div class="play">▶️</div><h3>VIDEO 03</h3><p>Video coming soon</p></div>
+
+<main class="container">
+<h2 style="text-align:center;color:#ffe28a">🎬 Our Videos</h2>
+<div id="videos"></div>
+
+<h2 style="text-align:center;color:#ffe28a;margin-top:35px">
+📲 Contact Us
+</h2>
+<div class="contacts">
+<a href="https://wa.me/" target="_blank">🟢 WhatsApp</a>
+<a href="https://youtube.com/" target="_blank">▶️ YouTube</a>
+<a href="https://t.me/" target="_blank">✈️ Telegram</a>
+<a href="https://chat.whatsapp.com/" target="_blank">👥 WhatsApp Group</a>
 </div>
-<div class="buttons">
-<a class="btn wa" href="#">💚 CONTACT WHATSAPP</a>
-<a class="btn yt" href="#">▶ GO TO YOUTUBE</a>
-<a class="btn tg" href="#">✈ GO TO TELEGRAM</a>
-<a class="btn group" href="#">👥 GO TO WHATSAPP GROUP</a>
-</div>
-<a class="admin" href="admin.html">🔐 ADMIN PANEL</a>
 </main>
+
+<div id="player">
+<div class="playerbox">
+<button class="close" onclick="closeVideo()">✖ Close</button>
+<div id="frame"></div>
+</div>
+</div>
+
 <footer>© 2026 PASINDU VIDEO HUB 💎</footer>
+
 <script>
-setInterval(()=>{
-let s=document.createElement("span");
-s.className="snow";
-s.textContent=["❄","❅","✦"][Math.floor(Math.random()*3)];
-s.style.left=Math.random()*100+"vw";
-s.style.fontSize=(12+Math.random()*18)+"px";
-s.style.animationDuration=(5+Math.random()*7)+"s";
-document.body.appendChild(s);
-setTimeout(()=>s.remove(),13000);
-},250);
+const defaultVideos = [
+ {
+  title:"Video 01",
+  embed:"https://fastestplay.icu/embed/wdst8ppsg5ki",
+  thumbnail:""
+ },
+ {title:"Video 02",embed:"",thumbnail:""},
+ {title:"Video 03",embed:"",thumbnail:""}
+];
+
+function loadVideos(){
+ let saved;
+ try{saved=JSON.parse(localStorage.getItem("pasinduVideos"))}
+ catch(e){saved=null}
+ const videos=Array.isArray(saved)?saved:defaultVideos;
+ const area=document.getElementById("videos");
+ area.innerHTML="";
+ videos.forEach((v,i)=>{
+  if(!v.embed)return;
+  const card=document.createElement("section");
+  card.className="video-card";
+  const heading=document.createElement("h2");
+  heading.textContent="🎥 "+(v.title||"Video "+(i+1));
+  const thumb=document.createElement("div");
+  thumb.className="thumb";
+  if(v.thumbnail){
+   const img=document.createElement("img");
+   img.src=v.thumbnail;
+   img.alt=v.title||"Video thumbnail";
+   thumb.appendChild(img);
+  }else{
+   thumb.innerHTML='<span style="font-size:48px">🎬</span>';
+  }
+  const play=document.createElement("span");
+  play.className="play";
+  play.textContent="▶";
+  thumb.appendChild(play);
+  thumb.onclick=()=>openVideo(v.embed);
+  const note=document.createElement("p");
+  note.className="watch";
+  note.textContent="▶ Click thumbnail to watch";
+  card.append(heading,thumb,note);
+  area.appendChild(card);
+ });
+}
+function openVideo(url){
+ if(!url)return;
+ const clean=url.trim();
+ if(!/^https:\/\/fastestplay\.icu\/embed\/[a-zA-Z0-9]+$/.test(clean)){
+  alert("Invalid video embed link");
+  return;
+ }
+ document.getElementById("frame").innerHTML=
+ '<iframe src="'+clean+'" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+ document.getElementById("player").style.display="flex";
+}
+function closeVideo(){
+ document.getElementById("frame").innerHTML="";
+ document.getElementById("player").style.display="none";
+}
+loadVideos();
 </script>
 </body>
 </html>
